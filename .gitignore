@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv*/
+env/
+outputs/
+data/
+*.npy
+*.npz
+*.tif
+*.tiff
+*.vtk
+*.csv

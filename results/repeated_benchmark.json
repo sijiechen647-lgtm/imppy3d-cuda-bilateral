@@ -1,0 +1,116 @@
+{
+  "project_root": "C:\\Users\\Sijie\\WorkBuddy\\2026-12-14-15-10-56",
+  "repeat_count": 3,
+  "cpu": [
+    {
+      "run": 1,
+      "returncode": 0,
+      "wall_seconds": 27.6103557000024,
+      "reported_total_seconds": 20.94348469999386,
+      "stage03_seconds": 10.484632600011537,
+      "save_binary_seconds": 6.390297999998438,
+      "status": "success",
+      "particles": 29
+    },
+    {
+      "run": 2,
+      "returncode": 0,
+      "wall_seconds": 23.757223099994007,
+      "reported_total_seconds": 19.88654849996965,
+      "stage03_seconds": 10.856525499999407,
+      "save_binary_seconds": 5.476882299990393,
+      "status": "success",
+      "particles": 29
+    },
+    {
+      "run": 3,
+      "returncode": 0,
+      "wall_seconds": 23.705845500007854,
+      "reported_total_seconds": 19.97303299998748,
+      "stage03_seconds": 10.98788329999661,
+      "save_binary_seconds": 5.455312499994761,
+      "status": "success",
+      "particles": 29
+    }
+  ],
+  "gpu": [
+    {
+      "run": 1,
+      "returncode": 0,
+      "wall_seconds": 17.47043629999098,
+      "reported_total_seconds": 11.462837999977637,
+      "stage03_seconds": 1.20023719999881,
+      "save_binary_seconds": 6.443935499992222,
+      "status": "success",
+      "particles": 29
+    },
+    {
+      "run": 2,
+      "returncode": 0,
+      "wall_seconds": 14.395088500008569,
+      "reported_total_seconds": 9.788443899975391,
+      "stage03_seconds": 0.7899913000001106,
+      "save_binary_seconds": 5.453877799998736,
+      "status": "success",
+      "particles": 29
+    },
+    {
+      "run": 3,
+      "returncode": 0,
+      "wall_seconds": 14.469999799999641,
+      "reported_total_seconds": 9.84842719999142,
+      "stage03_seconds": 0.8345847000018694,
+      "save_binary_seconds": 5.43676699999196,
+      "status": "success",
+      "particles": 29
+    }
+  ],
+  "statistics": {
+    "cpu_total": {
+      "median": 19.97303299998748,
+      "mean": 20.267688733316998,
+      "min": 19.88654849996965,
+      "max": 20.94348469999386,
+      "population_std": 0.47916248713658055
+    },
+    "gpu_total": {
+      "median": 9.84842719999142,
+      "mean": 10.366569699981483,
+      "min": 9.788443899975391,
+      "max": 11.462837999977637,
+      "population_std": 0.775565444585453
+    },
+    "cpu_stage03": {
+      "median": 10.856525499999407,
+      "mean": 10.776347133335852,
+      "min": 10.484632600011537,
+      "max": 10.98788329999661,
+      "population_std": 0.21313023345596832
+    },
+    "gpu_stage03": {
+      "median": 0.8345847000018694,
+      "mean": 0.9416044000002634,
+      "min": 0.7899913000001106,
+      "max": 1.20023719999881,
+      "population_std": 0.1837849046344583
+    },
+    "cpu_save_binary": {
+      "median": 5.476882299990393,
+      "mean": 5.774164266661198,
+      "min": 5.455312499994761,
+      "max": 6.390297999998438,
+      "population_std": 0.4357613238804222
+    },
+    "gpu_save_binary": {
+      "median": 5.453877799998736,
+      "mean": 5.7781934333276395,
+      "min": 5.43676699999196,
+      "max": 6.443935499992222,
+      "population_std": 0.4708025554761713
+    }
+  },
+  "speedups": {
+    "total_median": 2.0280429143046192,
+    "stage03_median": 13.008296821131623
+  }
+}

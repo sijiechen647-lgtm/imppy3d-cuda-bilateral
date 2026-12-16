@@ -1,0 +1,92 @@
+{
+  "status": "success",
+  "benchmark_type": "synthetic_scale_up",
+  "note": "Each official 256x256 slice was resized to 512x512 using bilinear interpolation; this is not the paper's real XCT dataset.",
+  "source": {
+    "path": "C:\\Users\\Sijie\\WorkBuddy\\2026-12-14-15-10-56\\data\\powder_particles_256\\powder_256_3d_flipz.npy",
+    "shape": [
+      256,
+      256,
+      256
+    ],
+    "sha256": "39ff24dbf952aec02128ef3b398f5983a6b1ca8b1a6e2657bd7a12b615fc6b37"
+  },
+  "scaled_input": {
+    "path": "C:\\Users\\Sijie\\WorkBuddy\\2026-12-14-15-10-56\\outputs\\scale_benchmark_512\\powder_512x512x256_synthetic.npy",
+    "shape": [
+      256,
+      512,
+      512
+    ],
+    "dtype": "uint8",
+    "sha256": "cd6d1468cab9a8373fddb3116554c35954cd134edff68fb428de781bebcd316e",
+    "resize_seconds": 0.06986319999850821
+  },
+  "params": {
+    "win_size": 12,
+    "sigma_color": 0.1,
+    "sigma_spatial": 16.0,
+    "bins": 10000,
+    "threshold": 100,
+    "spatial_taps": 121
+  },
+  "cpu_serial_seconds": {
+    "values": [
+      334.16082350000215,
+      417.0927594000095
+    ],
+    "median": 375.62679145000584,
+    "min": 334.16082350000215,
+    "max": 417.0927594000095,
+    "std": 41.46596795000369
+  },
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "properties": {
+      "MultiProcessorCount": 26,
+      "MaxThreadsPerBlock": 1024,
+      "MaxThreadsPerMultiProcessor": 1536
+    },
+    "variants": {
+      "naive": {
+        "seconds": {
+          "values": [
+            1.86743500000739,
+            1.8622086999966996
+          ],
+          "median": 1.8648218500020448,
+          "min": 1.8622086999966996,
+          "max": 1.86743500000739,
+          "std": 0.002613150005345233
+        },
+        "binary_mismatch_vs_cpu": 0,
+        "nonzero_voxels": 4014889
+      },
+      "shared": {
+        "seconds": {
+          "values": [
+            1.863783599997987,
+            1.879606699993019
+          ],
+          "median": 1.871695149995503,
+          "min": 1.863783599997987,
+          "max": 1.879606699993019,
+          "std": 0.007911549997515976
+        },
+        "binary_mismatch_vs_cpu": 0,
+        "nonzero_voxels": 4014889
+      }
+    }
+  },
+  "correctness": {
+    "cpu_binary_nonzero": 4014889,
+    "cpu_binary_values": [
+      0,
+      255
+    ]
+  },
+  "speedups": {
+    "naive_vs_cpu_median": 201.42770820150673,
+    "shared_vs_cpu_median": 200.68801879991426
+  }
+}
