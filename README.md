@@ -10,7 +10,7 @@
 - `src/baseline_full.py`：IMPPY3D 官方粉末颗粒完整流程 CPU 复现与逐阶段计时。
 - `src/bilateral_gpu.py`：CPU 参考、CUDA naive、CUDA shared-tile 和 threshold kernel。
 - `src/baseline_full_gpu.py`：将完整流程 stage 03 替换为 CUDA 实现。
-- `benchmarks/`：完整流程重复测量与 512×512 synthetic scale-up 测试。
+- `benchmarks/`：完整流程重复测量、512×512 synthetic scale-up，以及 bilateral-threshold 融合实验。
 - `results/`：实验 JSON、正确性报告和性能结果。
 
 ## 核心结果
@@ -26,6 +26,7 @@
 - 颗粒数：CPU/GPU 均为 `29`。
 - CUDA naive kernel 中位数约 `0.449 s`，约为 CPU 向量化参考的 `22.7×`。
 - shared tile 实测约比 naive 慢 `0.7%`，因此报告中将原因表述为基于结构与实验结果的推测，而非硬件计数器证明。
+- fused bilateral-threshold 与拆分版本二值结果 mismatch 为 `0`，但完整计时下约为 `0.999×`，说明当前主要瓶颈仍是双边滤波内部的 FP64 邻域计算。
 
 ## 数据与环境
 

@@ -1,0 +1,44 @@
+{
+  "status": "success",
+  "input_shape": [
+    256,
+    256,
+    256
+  ],
+  "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "params": {
+    "win_size": 12,
+    "spatial_taps": 121,
+    "threshold": 100,
+    "dtype": "float64"
+  },
+  "split_bilateral_then_threshold_seconds": {
+    "values": [
+      0.3853758000000198,
+      0.35430650000000696,
+      0.35954980000008163,
+      0.3567259000000149,
+      0.3561264999999594
+    ],
+    "median": 0.3567259000000149
+  },
+  "fused_bilateral_threshold_seconds": {
+    "values": [
+      0.35571459999994204,
+      0.3569305999999415,
+      0.3549632000000429,
+      0.3580226000000266,
+      0.3570647999999892
+    ],
+    "median": 0.3569305999999415
+  },
+  "speedup_fused_vs_split": 0.9994264991571846,
+  "binary_mismatch_fused_vs_split": 0,
+  "binary_mismatch_fused_vs_cpu": 0,
+  "binary_values": [
+    0,
+    255
+  ],
+  "nonzero_voxels": 988057,
+  "note": "Split includes bilateral kernel plus threshold kernel; fused writes uint8 binary output directly. Timings include device allocation/upload/download for both paths and exclude first compilation warmup."
+}
